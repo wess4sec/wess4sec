@@ -1,6 +1,6 @@
 <h1 align="center">Hey 👋, I'm Oussama Zehri</h1>
 <h3 align="center">Software Development Student | Penetration Testing & Application Security</h3>
-<h4 align="center">Seeking a 3-month PFE internship in Europe or remote</h4>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=700&lines=Web+Application+Security+(OWASP+Top+10);Active+Directory+Attack+%26+Defense;Full-Stack+Development+%7C+Node.js+%2B+React;Hack+The+Box+%7C+TryHackMe+Top+3%25;Always+Learning+%26+Building" />
