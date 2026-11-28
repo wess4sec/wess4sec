@@ -1,148 +1,131 @@
-<h1 align="center">Hey 👋, I'm Oussama Zehri</h1>
-<h3 align="center">Software Development Student | Penetration Testing & Application Security</h3>
+# Oussama Zehri
 
+<h1 align="center">Hi, I'm Oussama Zehri</h1>
+<h3 align="center">Software Engineering Student | Aspiring DevSecOps Engineer | Application Security</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=700&lines=Web+Application+Security+(OWASP+Top+10);Active+Directory+Attack+%26+Defense;Full-Stack+Development+%7C+Node.js+%2B+React;Hack+The+Box+%7C+TryHackMe+Top+3%25;Always+Learning+%26+Building" />
+  Building software, understanding infrastructure, and integrating security into the development lifecycle.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=700&lines=Software+Development+%26+Engineering;DevSecOps+%26+CI%2FCD+Security;Cloud+Infrastructure+%26+Automation;Application+Security+%26+Pentesting;Always+Building%2C+Learning+%26+Improving" />
 </p>
 
 ---
 
-<img align="right" alt="Cybersecurity" width="350" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Q0cGZ0M2o5NXZtOWJxM2h5aW9mMG5hbTB4Y3J4dTB3NnBzYW5xNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0HlNaQ6gWfllcjDO/giphy.gif">
+## About Me
 
-## 🧠 About Me
-
-- 🎓 IT student specializing in software development (ISET Tataouine, Tunisia)
-- 🔐 Self-taught in offensive security: web app pentesting and Active Directory
-- 💻 I build full-stack apps (Node.js, NestJS, React, Angular, Spring Boot) and test them like an attacker
-- 🏢 Recent internship: application security & pentesting at YouR OS (Jul–Sep 2026)
-- 🧪 Practicing on Hack The Box & TryHackMe (top 3%, 110+ machines)
-- 🌍 Looking for a 3-month PFE in penetration testing or application security
+- 🎓 Final-year IT student specializing in Information Systems Development at ISET Tataouine, Tunisia.
+- 💻 Interested in software engineering, backend development, infrastructure, and secure application design.
+- 🔐 Exploring DevSecOps, application security, penetration testing, and security automation.
+- 🐳 Currently strengthening my skills in Linux, Docker, Kubernetes, CI/CD, and AWS.
+- 🏗️ Preparing for a DevSecOps graduation project focused on CI/CD and software supply-chain security.
+- 🎯 Long-term goal: Build, deploy, and secure production-grade software and infrastructure.
 
 ---
 
-## ⚔️ Current Focus
+## Current Focus
 
-```bash
-> Web Application & API Security (OWASP Top 10)
-> Active Directory Attack & Defense
-> Secure Full-Stack Development
-> Privilege Escalation
-> SIEM / Wazuh Monitoring
-> Python Security Tools
+```text
+01. Software Engineering & Backend Development
+02. Linux Administration & Networking
+03. Docker & Kubernetes
+04. CI/CD Pipelines & Automation
+05. AWS & Cloud Infrastructure
+06. DevSecOps & Software Supply-Chain Security
+07. Application Security & Penetration Testing
 ```
 
 ---
 
-## 🏆 Certifications
+## Technologies & Tools
 
-- ✅ Active Directory Red Teaming Analyst (AD-RTS) — CWL
-- ✅ Multi-Cloud Red Teaming Analyst (MCRTA) — CWL
-- ✅ IBM Cybersecurity Fundamentals
-- ✅ Cisco Introduction to Cybersecurity
-- ✅ Hack The Box — Mythical Mini Pro Lab (completion certificate)
+### Programming & Development
 
-**Courses completed (no exam):** eJPTv2 · eCPPTv3 · CompTIA A+ · CompTIA Network+
-**In progress:** HTB CDSA · CRTP
-
----
-
-## 🧰 Languages & Tools
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,nodejs,express,nestjs,react,angular,spring,mongodb,mysql,linux,bash,git,github,vscode" />
-
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,nodejs,express,nestjs,react,angular,spring,php,html,css" />
 </p>
 
-### Security Tools
+### Databases & Infrastructure
 
-<p align="left">
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,docker,kubernetes,linux,bash,aws,git,github,jenkins" />
+</p>
 
-<img src="https://img.shields.io/badge/Burp_Suite-orange?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/FFUF-darkred?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Nessus-00ADEF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BloodHound-red?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Impacket-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+### Security & Monitoring
 
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-orange?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BloodHound-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Impacket-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-### 💻 Fullstack E-Commerce Platform
-- NestJS + Prisma, React + TypeScript, JWT authentication
-- Cart, checkout, orders, reviews, admin dashboard
+### Hkili — Tunisian AI Chatbot
+- Cross-platform mobile application built with Flutter.
+- Backend API with authentication and conversation management.
+- Exploring AI integration and conversational experiences.
 
-### 🔴 Active Directory Attack & Defense Lab
-- Kerberoasting, AS-REP Roasting, Pass-the-Hash, Shadow Credentials
-- BloodHound enumeration and GPO hardening
+### OpsDesk — IT Service Management Platform
+- Native Android application developed with Java.
+- Firebase integration for authentication and cloud data.
+- IT ticket management and service workflows.
 
-### 📝 CTF Writeups
-- TryHackMe and Hack The Box writeups on my [portfolio](https://wess4sec.github.io/writeups.html)
+### CyberTrack — Vulnerability Management Platform
+- MERN stack application with MongoDB, Express, React, and Node.js.
+- Vulnerability tracking, asset management, and remediation workflows.
+- NVD vulnerability data integration and database optimization.
 
-### 🎣 PhishGuard
-- Rule-based phishing detection engine (URLs and email headers)
-- Transparent risk scoring, no ML black box
-
-### 🔵 Wazuh SOC Lab & Detection Home Lab
-- Wazuh EDR deployment and alert monitoring
-- Kali attacker + Windows 10 with Sysmon, log-based detection validation
-
-### 🐍 Python Security Tools
-- Custom multi-threaded port scanner
-- Enumeration scripts and automation utilities
+### DevSecOps & Security Labs
+- Exploring CI/CD pipeline security and software supply-chain risks.
+- Practicing Linux, Active Directory, web application security, and infrastructure hardening.
+- Building hands-on labs to understand both attack and defense techniques.
 
 ---
 
-## 📊 GitHub Stats
+## Certifications & Learning
+
+- Active Directory Red Teaming Analyst — CWL
+- Multi-Cloud Red Teaming Analyst — CWL
+- IBM Cybersecurity Fundamentals
+- Cisco Introduction to Cybersecurity
+- Hack The Box — Mythical Mini Pro Lab
+
+**Additional coursework:** eJPTv2, eCPPTv3, CompTIA A+, CompTIA Network+.
+
+**Currently learning:** Docker, Kubernetes, AWS, CI/CD security, and HTB CDSA.
+
+---
+
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wess4sec&show_icons=true&theme=tokyonight" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wess4sec&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wess4sec&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🌍 Platforms
-
-<p align="left">
-
-<a href="https://tryhackme.com/p/OZx">
-  <img src="https://img.shields.io/badge/TryHackMe-Top%203%25-red?style=for-the-badge&logo=tryhackme&logoColor=white"/>
-</a>
-
-<a href="https://github.com/wess4sec">
-  <img src="https://img.shields.io/badge/GitHub-wess4sec-black?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/oussamazehri-426091278/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:oussamazehri12@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://wess4sec.github.io">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white"/>
-</a>
-
-</p>
-
----
+## Connect With Me
 
 <p align="center">
-  ⚡ "Security is not a product, but a process."
+  <a href="https://www.linkedin.com/in/oussamazehri-426091278/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:oussamazehri12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wess4sec.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=firefox&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building software. Securing systems. Automating infrastructure.</i>
 </p>
