@@ -1,58 +1,60 @@
 # Oussama Zehri
 
 <h1 align="center">Hi, I'm Oussama Zehri</h1>
-<h3 align="center">Software Engineering Student | Aspiring DevSecOps Engineer | Application Security</h3>
+<h3 align="center">IT Student | Aspiring DevSecOps Engineer | Software Development & Application Security</h3>
 
 <p align="center">
-  Building software, understanding infrastructure, and integrating security into the development lifecycle.
+  <a href="https://tryhackme.com/p/OZx">
+    <img src="https://img.shields.io/badge/TryHackMe-Top%203%25-red?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-DevSecOps-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-Tunisia-green?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=700&lines=Software+Development+%26+Engineering;DevSecOps+%26+CI%2FCD+Security;Cloud+Infrastructure+%26+Automation;Application+Security+%26+Pentesting;Always+Building%2C+Learning+%26+Improving" />
+  Interested in building reliable software, securing applications, and automating infrastructure.
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=650&lines=Software+Development;DevSecOps+%26+CI%2FCD+Security;Cloud+Infrastructure+%26+Automation;Application+Security;Always+Learning+and+Building" />
 </p>
 
 ---
 
 ## About Me
 
-- 🎓 Final-year IT student specializing in Information Systems Development at ISET Tataouine, Tunisia.
-- 💻 Interested in software engineering, backend development, infrastructure, and secure application design.
+- 🎓 Final-year Applied Bachelor's student in Information Technology, specializing in Information Systems Development at ISET Tataouine, Tunisia.
+- 💻 Interested in backend development, software architecture, and building practical applications.
 - 🔐 Exploring DevSecOps, application security, penetration testing, and security automation.
-- 🐳 Currently strengthening my skills in Linux, Docker, Kubernetes, CI/CD, and AWS.
-- 🏗️ Preparing for a DevSecOps graduation project focused on CI/CD and software supply-chain security.
-- 🎯 Long-term goal: Build, deploy, and secure production-grade software and infrastructure.
-
----
+- 🐳 Currently developing my knowledge of Linux, Docker, Kubernetes, CI/CD, and AWS.
+- 🏗️ Preparing for a graduation project focused on **CI/CD & Software Supply-Chain Attack and Hardening**.
+- 🏆 TryHackMe Top 3% — hands-on cybersecurity learning and practical labs.
 
 ## Current Focus
 
-```text
-01. Software Engineering & Backend Development
-02. Linux Administration & Networking
-03. Docker & Kubernetes
-04. CI/CD Pipelines & Automation
-05. AWS & Cloud Infrastructure
-06. DevSecOps & Software Supply-Chain Security
-07. Application Security & Penetration Testing
-```
+- Software Development & Backend Engineering
+- Linux Administration & Networking
+- Docker & Containerization
+- Kubernetes & Cloud Infrastructure
+- CI/CD Pipelines & Automation
+- DevSecOps & Software Supply-Chain Security
+- Application & API Security
 
----
+## Technical Skills
 
-## Technologies & Tools
-
-### Programming & Development
+**Programming & Development**
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,js,ts,nodejs,express,nestjs,react,angular,spring,php,html,css" />
 </p>
 
-### Databases & Infrastructure
+**Databases & Infrastructure**
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,docker,kubernetes,linux,bash,aws,git,github,jenkins" />
 </p>
 
-### Security & Monitoring
+**Cybersecurity & Monitoring**
 
 <p>
   <img src="https://img.shields.io/badge/Burp%20Suite-orange?style=for-the-badge&logo=burpsuite&logoColor=white" />
@@ -63,33 +65,30 @@
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
----
-
 ## Featured Projects
 
 ### Hkili — Tunisian AI Chatbot
-- Cross-platform mobile application built with Flutter.
+- Cross-platform mobile application developed with Flutter.
 - Backend API with authentication and conversation management.
-- Exploring AI integration and conversational experiences.
+- AI integration and conversational experience.
 
 ### OpsDesk — IT Service Management Platform
-- Native Android application developed with Java.
-- Firebase integration for authentication and cloud data.
+- Native Android application developed using Java.
+- Firebase authentication and cloud database integration.
 - IT ticket management and service workflows.
 
 ### CyberTrack — Vulnerability Management Platform
-- MERN stack application with MongoDB, Express, React, and Node.js.
+- MERN stack application (MongoDB, Express, React, Node.js).
 - Vulnerability tracking, asset management, and remediation workflows.
 - NVD vulnerability data integration and database optimization.
 
 ### DevSecOps & Security Labs
-- Exploring CI/CD pipeline security and software supply-chain risks.
-- Practicing Linux, Active Directory, web application security, and infrastructure hardening.
-- Building hands-on labs to understand both attack and defense techniques.
+- CI/CD pipeline security and software supply-chain security research.
+- Linux and Active Directory security labs.
+- Web application security and infrastructure hardening.
+- Attack simulation and defensive security practices.
 
----
-
-## Certifications & Learning
+## Certifications
 
 - Active Directory Red Teaming Analyst — CWL
 - Multi-Cloud Red Teaming Analyst — CWL
@@ -99,9 +98,7 @@
 
 **Additional coursework:** eJPTv2, eCPPTv3, CompTIA A+, CompTIA Network+.
 
-**Currently learning:** Docker, Kubernetes, AWS, CI/CD security, and HTB CDSA.
-
----
+**Currently learning:** HTB CDSA, Docker, Kubernetes, AWS, and CI/CD security.
 
 ## GitHub Statistics
 
@@ -109,8 +106,6 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=wess4sec&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wess4sec&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
----
 
 ## Connect With Me
 
@@ -127,5 +122,5 @@
 </p>
 
 <p align="center">
-  <i>Building software. Securing systems. Automating infrastructure.</i>
+  <i>Build. Secure. Automate. Improve.</i>
 </p>
